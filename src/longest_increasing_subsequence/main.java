@@ -2,7 +2,7 @@ package longest_increasing_subsequence;
 
 import java.util.Scanner;
 
-public class mainArray {
+public class main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("nhap chuoi: ");
